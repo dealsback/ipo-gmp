@@ -1,6 +1,7 @@
 {
-  "lastUpdatedIST": "2026-12-14T14:03:00+05:30",
-  "lastUpdatedLabel": "14 Dec 2026, 02:03 PM IST",
+  "lastUpdatedIST": "2026-12-16T12:43:44.204142+05:30",
+  "lastUpdatedLabel": "16 Dec 2026, 12:43 PM IST",
+  "todayISO": "2026-12-16",
   "sources": [
     "NSE India",
     "BSE India",
@@ -30,7 +31,12 @@
       "listSort": "2026-12-18",
       "registrar": "KFin Technologies Ltd",
       "dates": "Open: 11 Dec – 15 Dec 2026 • Allotment: 16 Dec • Bank Unblock (Not Allotted): 17 Dec • Listing: 18 Dec 2026",
-      "subscription": { "qib": 0.66, "nii": 2.74, "retail": 4.92, "total": 2.42 }
+      "subscription": {
+        "qib": 0.66,
+        "nii": 2.74,
+        "retail": 4.92,
+        "total": 2.42
+      }
     },
     {
       "id": "lalbaba",
@@ -42,13 +48,18 @@
       "minPrice": 400,
       "maxPrice": 422,
       "lotSize": 35,
-      "issueSizeCr": 967.00,
+      "issueSizeCr": 967.0,
       "gmp": 82,
       "openSort": "2026-12-10",
       "listSort": "2026-12-17",
       "registrar": "MUFG Intime India Pvt Ltd",
       "dates": "Open: 10 Dec – 14 Dec 2026 (Closes Today) • Allotment: 15 Dec • Bank Unblock (Not Allotted): 16 Dec • Listing: 17 Dec 2026",
-      "subscription": { "qib": 0.07, "nii": 2.83, "retail": 1.97, "total": 1.59 }
+      "subscription": {
+        "qib": 0.07,
+        "nii": 2.83,
+        "retail": 1.97,
+        "total": 1.59
+      }
     },
     {
       "id": "oyo",
@@ -60,13 +71,18 @@
       "minPrice": 12,
       "maxPrice": 13,
       "lotSize": 1153,
-      "issueSizeCr": 3350.00,
-      "gmp": 0.50,
+      "issueSizeCr": 3350.0,
+      "gmp": 0.5,
       "openSort": "2026-12-11",
       "listSort": "2026-12-18",
       "registrar": "MUFG Intime India Pvt Ltd",
       "dates": "Open: 11 Dec – 15 Dec 2026 • Allotment: 16 Dec • Bank Unblock (Not Allotted): 17 Dec • Listing: 18 Dec 2026",
-      "subscription": { "qib": 0.55, "nii": 0.15, "retail": 0.52, "total": 0.44 }
+      "subscription": {
+        "qib": 0.55,
+        "nii": 0.15,
+        "retail": 0.52,
+        "total": 0.44
+      }
     },
     {
       "id": "fibe",
@@ -84,7 +100,12 @@
       "listSort": "2026-12-17",
       "registrar": "MUFG Intime India Pvt Ltd",
       "dates": "Open: 10 Dec – 14 Dec 2026 (Closes Today) • Allotment: 15 Dec • Bank Unblock (Not Allotted): 16 Dec • Listing: 17 Dec 2026",
-      "subscription": { "qib": 1.20, "nii": 0.05, "retail": 0.07, "total": 0.39 }
+      "subscription": {
+        "qib": 1.2,
+        "nii": 0.05,
+        "retail": 0.07,
+        "total": 0.39
+      }
     },
     {
       "id": "govindah",
@@ -102,7 +123,12 @@
       "listSort": "2026-12-18",
       "registrar": "Bigshare Services Pvt Ltd",
       "dates": "Open: 11 Dec – 15 Dec 2026 • Allotment: 16 Dec • Bank Unblock (Not Allotted): 17 Dec • Listing: 18 Dec 2026",
-      "subscription": { "qib": 2.88, "nii": 1.00, "retail": 0.29, "total": 0.30 }
+      "subscription": {
+        "qib": 2.88,
+        "nii": 1.0,
+        "retail": 0.29,
+        "total": 0.3
+      }
     },
     {
       "id": "dasra",
@@ -120,7 +146,12 @@
       "listSort": "2026-12-22",
       "registrar": "Bigshare Services Pvt Ltd",
       "dates": "Opens: 15 Dec – 17 Dec 2026 • Allotment: 18 Dec • Bank Unblock (Not Allotted): 21 Dec • Listing: 22 Dec 2026",
-      "subscription": { "qib": 0, "nii": 0, "retail": 0, "total": 0 }
+      "subscription": {
+        "qib": 0,
+        "nii": 0,
+        "retail": 0,
+        "total": 0
+      }
     },
     {
       "id": "alps",
@@ -138,7 +169,12 @@
       "listSort": "2026-12-22",
       "registrar": "KFin Technologies Ltd",
       "dates": "Opens: 15 Dec – 17 Dec 2026 • Allotment: 18 Dec • Bank Unblock (Not Allotted): 21 Dec • Listing: 22 Dec 2026",
-      "subscription": { "qib": 0, "nii": 0, "retail": 0, "total": 0 }
+      "subscription": {
+        "qib": 0,
+        "nii": 0,
+        "retail": 0,
+        "total": 0
+      }
     },
     {
       "id": "svatantra",
@@ -156,7 +192,12 @@
       "listSort": "2026-12-23",
       "registrar": "MUFG Intime India Pvt Ltd",
       "dates": "Opens: 16 Dec – 18 Dec 2026 • Allotment: 21 Dec • Bank Unblock (Not Allotted): 22 Dec • Listing: 23 Dec 2026",
-      "subscription": { "qib": 0, "nii": 0, "retail": 0, "total": 0 }
+      "subscription": {
+        "qib": 0,
+        "nii": 0,
+        "retail": 0,
+        "total": 0
+      }
     },
     {
       "id": "sillverton",
@@ -168,13 +209,18 @@
       "minPrice": 68,
       "maxPrice": 72,
       "lotSize": 208,
-      "issueSizeCr": 425.00,
+      "issueSizeCr": 425.0,
       "gmp": 7,
       "openSort": "2026-12-16",
       "listSort": "2026-12-23",
       "registrar": "MUFG Intime India Pvt Ltd",
       "dates": "Opens: 16 Dec – 18 Dec 2026 • Allotment: 21 Dec • Bank Unblock (Not Allotted): 22 Dec • Listing: 23 Dec 2026",
-      "subscription": { "qib": 0, "nii": 0, "retail": 0, "total": 0 }
+      "subscription": {
+        "qib": 0,
+        "nii": 0,
+        "retail": 0,
+        "total": 0
+      }
     },
     {
       "id": "appl",
@@ -192,7 +238,12 @@
       "listSort": "2026-12-24",
       "registrar": "KFin Technologies Ltd",
       "dates": "Opens: 17 Dec – 21 Dec 2026 • Allotment: 22 Dec • Bank Unblock (Not Allotted): 23 Dec • Listing: 24 Dec 2026",
-      "subscription": { "qib": 0, "nii": 0, "retail": 0, "total": 0 }
+      "subscription": {
+        "qib": 0,
+        "nii": 0,
+        "retail": 0,
+        "total": 0
+      }
     },
     {
       "id": "carlsberg",
@@ -204,18 +255,23 @@
       "minPrice": 0,
       "maxPrice": 0,
       "lotSize": 23,
-      "issueSizeCr": 5500.00,
+      "issueSizeCr": 5500.0,
       "gmp": 120,
       "openSort": "2026-12-17",
       "listSort": "2026-12-24",
       "registrar": "MUFG Intime India Pvt Ltd",
       "dates": "Opens: 17 Dec – 21 Dec 2026 • Allotment: 22 Dec • Bank Unblock (Not Allotted): 23 Dec • Listing: 24 Dec 2026",
-      "subscription": { "qib": 0, "nii": 0, "retail": 0, "total": 0 }
+      "subscription": {
+        "qib": 0,
+        "nii": 0,
+        "retail": 0,
+        "total": 0
+      }
     },
     {
       "id": "mehtahitech",
       "name": "Mehta Hitech Industries Ltd",
-      "status": "CLOSED",
+      "status": "LISTED",
       "segment": "Mainboard",
       "exchange": "NSE, BSE",
       "sector": "Industrial CNC & Laser Machinery",
@@ -228,12 +284,19 @@
       "listSort": "2026-12-15",
       "registrar": "KFin Technologies Ltd",
       "dates": "Closed: 10 Dec 2026 • Allotment: 11 Dec (Out) • Bank Unblock (Not Allotted): 14 Dec • Listing: 15 Dec 2026",
-      "subscription": { "qib": 65.14, "nii": 227.90, "retail": 35.41, "total": 83.03 }
+      "subscription": {
+        "qib": 65.14,
+        "nii": 227.9,
+        "retail": 35.41,
+        "total": 83.03
+      },
+      "actualListing": 265.0,
+      "currentLtp": 265.0
     },
     {
       "id": "incred",
       "name": "InCred Holdings Ltd",
-      "status": "CLOSED",
+      "status": "LISTED",
       "segment": "Mainboard",
       "exchange": "NSE, BSE",
       "sector": "Diversified NBFC & Wealth Management",
@@ -241,12 +304,19 @@
       "maxPrice": 130,
       "lotSize": 115,
       "issueSizeCr": 1494.05,
-      "gmp": 0.50,
+      "gmp": 0.5,
       "openSort": "2026-12-09",
       "listSort": "2026-12-16",
       "registrar": "MUFG Intime India Pvt Ltd",
       "dates": "Closed: 11 Dec 2026 • Allotment: 14 Dec (Today) • Bank Unblock (Not Allotted): 15 Dec • Listing: 16 Dec 2026",
-      "subscription": { "qib": 12.86, "nii": 1.80, "retail": 0.84, "total": 4.50 }
+      "subscription": {
+        "qib": 12.86,
+        "nii": 1.8,
+        "retail": 0.84,
+        "total": 4.5
+      },
+      "actualListing": 130.5,
+      "currentLtp": 130.5
     },
     {
       "id": "encube",
@@ -260,13 +330,154 @@
       "lotSize": 22,
       "issueSizeCr": 2830.79,
       "gmp": 239,
-      "actualListing": 945.00,
-      "currentLtp": 979.70,
+      "actualListing": 945.0,
+      "currentLtp": 979.7,
       "listingDateLabel": "10 Dec 2026",
       "listSort": "2026-12-10",
       "registrar": "MUFG Intime India Pvt Ltd",
       "dates": "Listed on 10 Dec 2026 • Issue Price: ₹657 • Listed At: ₹945.00 NSE / ₹950.00 BSE (+43.84%)",
-      "subscription": { "qib": 226.36, "nii": 73.83, "retail": 7.98, "total": 85.96 }
+      "subscription": {
+        "qib": 226.36,
+        "nii": 73.83,
+        "retail": 7.98,
+        "total": 85.96
+      }
+    },
+    {
+      "id": "alpsdigitaldevices",
+      "name": "Alps Digital Devices Limited",
+      "status": "OPEN",
+      "segment": "SME",
+      "exchange": "NSE Emerge",
+      "minPrice": 112.0,
+      "maxPrice": 118.0,
+      "lotSize": 15,
+      "issueSizeCr": 0.34,
+      "openSort": "2026-12-15",
+      "closeSort": "2026-12-17",
+      "dates": "Open: 15-Dec-2026 – 17-Dec-2026",
+      "subscription": {
+        "total": 0.0
+      }
+    },
+    {
+      "id": "dasrahealthcarelim",
+      "name": "Dasra Healthcare Limited",
+      "status": "OPEN",
+      "segment": "SME",
+      "exchange": "NSE Emerge",
+      "minPrice": 184.0,
+      "maxPrice": 194.0,
+      "lotSize": 15,
+      "issueSizeCr": 0.38,
+      "openSort": "2026-12-15",
+      "closeSort": "2026-12-17",
+      "dates": "Open: 15-Dec-2026 – 17-Dec-2026",
+      "subscription": {
+        "total": 0.0
+      }
+    },
+    {
+      "id": "sillvertonindustri",
+      "name": "Sillverton Industries Limited",
+      "status": "OPEN",
+      "segment": "Mainboard",
+      "exchange": "NSE, BSE",
+      "minPrice": 68.0,
+      "maxPrice": 72.0,
+      "lotSize": 15,
+      "issueSizeCr": 4.24,
+      "openSort": "2026-12-16",
+      "closeSort": "2026-12-18",
+      "dates": "Open: 16-Dec-2026 – 18-Dec-2026",
+      "subscription": {
+        "total": 0.0
+      }
+    },
+    {
+      "id": "svatantramicrofinl",
+      "name": "Svatantra Microfin Limited",
+      "status": "OPEN",
+      "segment": "Mainboard",
+      "exchange": "NSE, BSE",
+      "minPrice": 104.0,
+      "maxPrice": 110.0,
+      "lotSize": 15,
+      "issueSizeCr": 14.28,
+      "openSort": "2026-12-16",
+      "closeSort": "2026-12-18",
+      "dates": "Open: 16-Dec-2026 – 18-Dec-2026",
+      "subscription": {
+        "total": 0.0
+      }
+    },
+    {
+      "id": "applcontainerslimi",
+      "name": "APPL Containers Limited",
+      "status": "UPCOMING",
+      "segment": "Mainboard",
+      "exchange": "NSE, BSE",
+      "minPrice": 774.0,
+      "maxPrice": 819.0,
+      "lotSize": 15,
+      "issueSizeCr": 0.37,
+      "openSort": "2026-12-17",
+      "closeSort": "2026-12-21",
+      "dates": "Open: 17-Dec-2026 – 21-Dec-2026",
+      "subscription": {
+        "total": 0.0
+      }
+    },
+    {
+      "id": "carlsbergindialimi",
+      "name": "Carlsberg India Limited",
+      "status": "UPCOMING",
+      "segment": "Mainboard",
+      "exchange": "NSE, BSE",
+      "minPrice": 404.0,
+      "maxPrice": 425.0,
+      "lotSize": 15,
+      "issueSizeCr": 8.64,
+      "openSort": "2026-12-17",
+      "closeSort": "2026-12-21",
+      "dates": "Open: 17-Dec-2026 – 21-Dec-2026",
+      "subscription": {
+        "total": 0.0
+      }
+    },
+    {
+      "id": "hotelpolotowerslim",
+      "name": "Hotel Polo Towers Limited",
+      "status": "UPCOMING",
+      "segment": "Mainboard",
+      "exchange": "NSE, BSE",
+      "minPrice": 255.0,
+      "maxPrice": 268.0,
+      "lotSize": 15,
+      "issueSizeCr": 1.61,
+      "openSort": "2026-12-17",
+      "closeSort": "2026-12-21",
+      "dates": "Open: 17-Dec-2026 – 21-Dec-2026",
+      "subscription": {
+        "total": 0.0
+      }
+    },
+    {
+      "id": "ujinpharmalimited",
+      "name": "Ujin Pharma Limited",
+      "status": "UPCOMING",
+      "segment": "Mainboard",
+      "exchange": "NSE, BSE",
+      "minPrice": 145.0,
+      "maxPrice": 153.0,
+      "lotSize": 15,
+      "issueSizeCr": 1.92,
+      "openSort": "2026-12-17",
+      "closeSort": "2026-12-21",
+      "dates": "Open: 17-Dec-2026 – 21-Dec-2026",
+      "subscription": {
+        "total": 0.0
+      }
     }
   ]
 }
