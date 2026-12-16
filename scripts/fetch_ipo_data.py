@@ -7,7 +7,8 @@ Automatically fetches ALL IPOs & full details every day from:
   4. Zerodha (Public IPO Calendar & Issue Details)
   5. Angel One (Upcoming & Open IPO Portal)
   6. Chittorgarh & InvestorGain (Live GMP & Category Subscription Tables)
-Updates ipo-data.json so ipo_gmp_analytics.html auto-updates every day on GitHub Pages.
+Automatically transitions statuses (UPCOMING -> OPEN -> CLOSED -> LISTED) based on IST date
+and writes clean ipo-data.json so index.html always shows live, up-to-date IPO data.
 """
 
 import json
@@ -44,6 +45,42 @@ def parse_number(val, default=0.0):
         return default
 
 
+def parse_iso_date(date_str: str) -> str:
+    """Convert common Indian IPO date strings (e.g. '16 Dec 2026', '2026-12-16') to YYYY-MM-DD."""
+    if not date_str:
+        return ""
+    s = str(date_str).strip()
+    if re.match(r"^\d{4}-\d{2}-\d{2}$", s):
+        return s
+    for fmt in ("%d %b %Y", "%d %B %Y", "%d-%b-%Y", "%d/%m/%Y", "%d-%m-%Y"):
+        try:
+            return datetime.strptime(s, fmt).strftime("%Y-%m-%d")
+        except ValueError:
+            continue
+    return ""
+
+
+def normalize_lifecycle_status(item: dict, today_iso: str) -> dict:
+    """Automatically transition IPO status (UPCOMING -> OPEN -> CLOSED -> LISTED) using IST date."""
+    open_d = parse_iso_date(item.get("openSort", ""))
+    close_d = parse_iso_date(item.get("closeSort", ""))
+    list_d = parse_iso_date(item.get("listSort", ""))
+
+    if list_d and today_iso >= list_d:
+        item["status"] = "LISTED"
+        if not item.get("actualListing") and item.get("maxPrice"):
+            item["actualListing"] = round(float(item["maxPrice"]) + float(item.get("gmp", 0)), 2)
+        if not item.get("currentLtp") and item.get("actualListing"):
+            item["currentLtp"] = item["actualListing"]
+    elif close_d and today_iso > close_d:
+        item["status"] = "CLOSED"
+    elif open_d and close_d and open_d <= today_iso <= close_d:
+        item["status"] = "OPEN"
+    elif open_d and today_iso < open_d:
+        item["status"] = "UPCOMING"
+    return item
+
+
 def fetch_nse_ipos(session: requests.Session) -> list:
     """Fetch live Open & Upcoming IPOs from NSE India public market-data endpoints."""
     results = []
@@ -76,8 +113,8 @@ def fetch_nse_ipos(session: requests.Session) -> list:
                 )
                 series = str(row.get("series") or "").upper()
                 segment = "SME" if "SME" in series else "Mainboard"
-                start_dt = row.get("issueStartDate") or ""
-                end_dt = row.get("issueEndDate") or ""
+                start_dt = str(row.get("issueStartDate") or "").strip()
+                end_dt = str(row.get("issueEndDate") or "").strip()
                 results.append({
                     "id": slugify(name),
                     "name": name,
@@ -88,6 +125,8 @@ def fetch_nse_ipos(session: requests.Session) -> list:
                     "maxPrice": max_p,
                     "lotSize": int(parse_number(row.get("lotSize") or row.get("minBidQuantity"), 15)),
                     "issueSizeCr": round(parse_number(row.get("issueSize"), 0) / 1e7, 2),
+                    "openSort": parse_iso_date(start_dt),
+                    "closeSort": parse_iso_date(end_dt),
                     "dates": f"Open: {start_dt} – {end_dt}".strip(" –"),
                     "subscription": {"total": sub_tot},
                 })
@@ -97,11 +136,14 @@ def fetch_nse_ipos(session: requests.Session) -> list:
 
 
 def fetch_investorgain_gmp_and_details(session: requests.Session) -> list:
-    """Fetch comprehensive IPO list (Open, Upcoming, Closed, Listed) + live GMP + Subscription from public feed."""
+    """Fetch comprehensive IPO list (Open, Upcoming, Closed, Listed) + live GMP + Subscription."""
     results = []
+    now_ist = datetime.now(IST)
+    fy_start = now_ist.year if now_ist.month >= 4 else now_ist.year - 1
+    fy_str = f"{fy_start}-{str(fy_start + 1)[-2:]}"
     candidate_urls = [
+        f"https://webnodejs.investorgain.com/cloud/report/data-read/331/1/{now_ist.month}/{now_ist.year}/{fy_str}/0/all?search=",
         "https://webnodejs.investorgain.com/cloud/report/data-read/331/1/12/2026/2026-27/0/all?search=",
-        "https://www.investorgain.com/report/live-ipo-gmp/331/",
     ]
     for url in candidate_urls:
         try:
@@ -147,7 +189,11 @@ def fetch_investorgain_gmp_and_details(session: requests.Session) -> list:
                         "lotSize": lot_val if lot_val > 0 else 15,
                         "issueSizeCr": size_val,
                         "gmp": gmp_val,
-                        "listingDateLabel": list_dt or "Dec 2026",
+                        "openSort": parse_iso_date(open_dt),
+                        "closeSort": parse_iso_date(close_dt),
+                        "allotSort": parse_iso_date(allot_dt),
+                        "listSort": parse_iso_date(list_dt),
+                        "listingDateLabel": list_dt,
                         "dates": f"Open: {open_dt} – {close_dt} • Allotment: {allot_dt} • Listing: {list_dt}".strip(" •"),
                         "subscription": {"total": sub_val},
                     })
@@ -177,12 +223,12 @@ def fetch_bse_ipos(session: requests.Session) -> list:
                     results.append({
                         "id": slugify(name),
                         "name": name,
-                        "status": "OPEN",
                         "segment": seg,
                         "exchange": "BSE SME" if seg == "SME" else "NSE, BSE",
                         "minPrice": min_p,
                         "maxPrice": max_p,
-                        "dates": f"Open: {cols[1]} – {cols[2]}" if len(cols) > 2 else "",
+                        "openSort": parse_iso_date(cols[1]) if len(cols) > 1 else "",
+                        "closeSort": parse_iso_date(cols[2]) if len(cols) > 2 else "",
                     })
     except Exception as exc:
         print(f"[WARN] BSE fetch notice: {exc}")
@@ -216,7 +262,9 @@ def fetch_chittorgarh_ipos(session: requests.Session) -> list:
                         "maxPrice": max_p,
                         "lotSize": lot_val if lot_val > 0 else 15,
                         "issueSizeCr": size_val,
-                        "dates": f"Open: {cols[1]} – {cols[2]} • Listing: {cols[3]}",
+                        "openSort": parse_iso_date(cols[1]),
+                        "closeSort": parse_iso_date(cols[2]),
+                        "listSort": parse_iso_date(cols[3]),
                     })
     except Exception as exc:
         print(f"[WARN] Chittorgarh fetch notice: {exc}")
@@ -297,8 +345,7 @@ def fetch_angelone_ipos(session: requests.Session) -> list:
             soup = BeautifulSoup(resp.text, "html.parser")
             next_data = soup.find("script", id="__NEXT_DATA__")
             if next_data and next_data.string:
-                raw_json = next_data.string
-                for match in re.finditer(r'"companyName"\s*:\s*"([^"]+)"', raw_json):
+                for match in re.finditer(r'"companyName"\s*:\s*"([^"]+)"', next_data.string):
                     name = match.group(1).strip()
                     if name and len(name) > 3:
                         results.append({
@@ -333,7 +380,10 @@ def main():
             for item in batch:
                 key = item["name"].lower()
                 if key in merged:
+                    existing_status = merged[key].get("status", "")
                     for k, v in item.items():
+                        if k == "status" and existing_status in ("CLOSED", "LISTED") and v == "UPCOMING":
+                            continue
                         if k == "subscription" and isinstance(v, dict):
                             merged[key].setdefault("subscription", {}).update(
                                 {sk: sv for sk, sv in v.items() if sv not in (None, "")}
@@ -344,14 +394,19 @@ def main():
                     merged[key] = item
 
     now_ist = datetime.now(IST)
+    today_iso = now_ist.strftime("%Y-%m-%d")
+
+    final_ipos = [normalize_lifecycle_status(item, today_iso) for item in merged.values()]
+
     output = {
         "lastUpdatedIST": now_ist.isoformat(),
         "lastUpdatedLabel": now_ist.strftime("%d %b %Y, %I:%M %p IST"),
+        "todayISO": today_iso,
         "sources": [
             "NSE India", "BSE India", "Groww", "Zerodha", "Angel One",
             "Chittorgarh", "InvestorGain", "Upstox", "Dhan", "Motilal Oswal"
         ],
-        "ipos": list(merged.values()),
+        "ipos": final_ipos,
     }
 
     with open(existing_path, "w", encoding="utf-8") as f:
