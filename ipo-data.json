@@ -1,7 +1,7 @@
 {
-  "lastUpdatedIST": "2026-12-16T20:37:47.256671+05:30",
-  "lastUpdatedLabel": "16 Dec 2026, 08:37 PM IST",
-  "todayISO": "2026-12-16",
+  "lastUpdatedIST": "2026-12-17T16:18:07.038189+05:30",
+  "lastUpdatedLabel": "17 Dec 2026, 04:18 PM IST",
+  "todayISO": "2026-12-17",
   "replaceAll": false,
   "sources": [
     "Groww IPO (groww.in/ipo)",
@@ -78,7 +78,7 @@
     {
       "id": "applcontainerslimi",
       "name": "APPL Containers Limited",
-      "status": "UPCOMING",
+      "status": "OPEN",
       "segment": "Mainboard",
       "exchange": "NSE, BSE",
       "minPrice": 774.0,
@@ -93,13 +93,13 @@
     {
       "id": "carlsbergindialimi",
       "name": "Carlsberg India Limited",
-      "status": "UPCOMING",
+      "status": "OPEN",
       "segment": "Mainboard",
       "exchange": "NSE, BSE",
       "minPrice": 404.0,
       "maxPrice": 425.0,
       "lotSize": 15,
-      "issueSizeCr": 8.64,
+      "issueSizeCr": 6.05,
       "openSort": "2026-12-17",
       "closeSort": "2026-12-21",
       "dates": "Open: 17-Dec-2026 – 21-Dec-2026",
@@ -108,7 +108,7 @@
     {
       "id": "hotelpolotowerslim",
       "name": "Hotel Polo Towers Limited",
-      "status": "UPCOMING",
+      "status": "OPEN",
       "segment": "Mainboard",
       "exchange": "NSE, BSE",
       "minPrice": 255.0,
@@ -123,7 +123,7 @@
     {
       "id": "ujinpharmalimited",
       "name": "Ujin Pharma Limited",
-      "status": "UPCOMING",
+      "status": "OPEN",
       "segment": "Mainboard",
       "exchange": "NSE, BSE",
       "minPrice": 145.0,
@@ -138,7 +138,7 @@
     {
       "id": "haritindustrieslim",
       "name": "Harit Industries Limited",
-      "status": "UPCOMING",
+      "status": "OPEN",
       "segment": "SME",
       "exchange": "NSE Emerge",
       "minPrice": 114.0,
