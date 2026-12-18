@@ -1,7 +1,7 @@
 {
-  "lastUpdatedIST": "2026-12-18T15:52:08.362644+05:30",
-  "lastUpdatedLabel": "18 Dec 2026, 03:52 PM IST",
-  "todayISO": "2026-12-18",
+  "lastUpdatedIST": "2026-12-19T00:09:55.242432+05:30",
+  "lastUpdatedLabel": "19 Dec 2026, 12:09 AM IST",
+  "todayISO": "2026-12-19",
   "replaceAll": false,
   "sources": [
     "Groww IPO (groww.in/ipo)",
@@ -15,36 +15,6 @@
     "InvestorGain"
   ],
   "ipos": [
-    {
-      "id": "sillvertonindustri",
-      "name": "Sillverton Industries Limited",
-      "status": "OPEN",
-      "segment": "Mainboard",
-      "exchange": "NSE, BSE",
-      "minPrice": 68.0,
-      "maxPrice": 72.0,
-      "lotSize": 15,
-      "issueSizeCr": 4.24,
-      "openSort": "2026-12-16",
-      "closeSort": "2026-12-18",
-      "dates": "Open: 16-Dec-2026 – 18-Dec-2026",
-      "subscription": {}
-    },
-    {
-      "id": "svatantramicrofinl",
-      "name": "Svatantra Microfin Limited",
-      "status": "OPEN",
-      "segment": "Mainboard",
-      "exchange": "NSE, BSE",
-      "minPrice": 104.0,
-      "maxPrice": 110.0,
-      "lotSize": 15,
-      "issueSizeCr": 14.28,
-      "openSort": "2026-12-16",
-      "closeSort": "2026-12-18",
-      "dates": "Open: 16-Dec-2026 – 18-Dec-2026",
-      "subscription": {}
-    },
     {
       "id": "applcontainerslimi",
       "name": "APPL Containers Limited",
@@ -163,6 +133,36 @@
       "openSort": "2026-12-21",
       "closeSort": "2026-12-23",
       "dates": "Open: 21-Dec-2026 – 23-Dec-2026",
+      "subscription": {}
+    },
+    {
+      "id": "krishnabuildspacel",
+      "name": "Krishna Buildspace Limited",
+      "status": "UPCOMING",
+      "segment": "Mainboard",
+      "exchange": "NSE, BSE",
+      "minPrice": 129.0,
+      "maxPrice": 136.0,
+      "lotSize": 15,
+      "issueSizeCr": 0.99,
+      "openSort": "2026-12-22",
+      "closeSort": "2026-12-24",
+      "dates": "Open: 22-Dec-2026 – 24-Dec-2026",
+      "subscription": {}
+    },
+    {
+      "id": "sagardefenceengine",
+      "name": "Sagar Defence Engineering Limited",
+      "status": "UPCOMING",
+      "segment": "Mainboard",
+      "exchange": "NSE, BSE",
+      "minPrice": 93.0,
+      "maxPrice": 98.0,
+      "lotSize": 15,
+      "issueSizeCr": 36.66,
+      "openSort": "2026-12-22",
+      "closeSort": "2026-12-24",
+      "dates": "Open: 22-Dec-2026 – 24-Dec-2026",
       "subscription": {}
     },
     {
