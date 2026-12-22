@@ -1,6 +1,6 @@
 {
-  "lastUpdatedIST": "2026-12-22T03:27:25.655174+05:30",
-  "lastUpdatedLabel": "22 Dec 2026, 03:27 AM IST",
+  "lastUpdatedIST": "2026-12-22T16:33:22.730344+05:30",
+  "lastUpdatedLabel": "22 Dec 2026, 04:33 PM IST",
   "todayISO": "2026-12-22",
   "replaceAll": false,
   "sources": [
@@ -103,6 +103,36 @@
       "openSort": "2026-12-22",
       "closeSort": "2026-12-24",
       "dates": "Open: 22-Dec-2026 – 24-Dec-2026",
+      "subscription": {}
+    },
+    {
+      "id": "translinetechnolog",
+      "name": "Transline Technologies Limited",
+      "status": "UPCOMING",
+      "segment": "Mainboard",
+      "exchange": "NSE, BSE",
+      "minPrice": 252.0,
+      "maxPrice": 265.0,
+      "lotSize": 15,
+      "issueSizeCr": 1.62,
+      "openSort": "2026-12-28",
+      "closeSort": "2026-12-30",
+      "dates": "Open: 28-Dec-2026 – 30-Dec-2026",
+      "subscription": {}
+    },
+    {
+      "id": "conceptiatechnolog",
+      "name": "Conceptia Technologies Limited",
+      "status": "UPCOMING",
+      "segment": "SME",
+      "exchange": "NSE Emerge",
+      "minPrice": 77.0,
+      "maxPrice": 81.0,
+      "lotSize": 15,
+      "issueSizeCr": 0.26,
+      "openSort": "2026-12-28",
+      "closeSort": "2026-12-30",
+      "dates": "Open: 28-Dec-2026 – 30-Dec-2026",
       "subscription": {}
     }
   ]
