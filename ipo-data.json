@@ -1,7 +1,7 @@
 {
-  "lastUpdatedIST": "2026-12-22T16:33:22.730344+05:30",
-  "lastUpdatedLabel": "22 Dec 2026, 04:33 PM IST",
-  "todayISO": "2026-12-22",
+  "lastUpdatedIST": "2026-12-23T01:45:11.986369+05:30",
+  "lastUpdatedLabel": "23 Dec 2026, 01:45 AM IST",
+  "todayISO": "2026-12-23",
   "replaceAll": false,
   "sources": [
     "Groww IPO (groww.in/ipo)",
@@ -15,36 +15,6 @@
     "InvestorGain"
   ],
   "ipos": [
-    {
-      "id": "anjalilabtechlimit",
-      "name": "Anjali Labtech Limited",
-      "status": "OPEN",
-      "segment": "Mainboard",
-      "exchange": "NSE, BSE",
-      "minPrice": 512.0,
-      "maxPrice": 539.0,
-      "lotSize": 15,
-      "issueSizeCr": 1.5,
-      "openSort": "2026-12-18",
-      "closeSort": "2026-12-22",
-      "dates": "Open: 18-Dec-2026 – 22-Dec-2026",
-      "subscription": {}
-    },
-    {
-      "id": "ndrinvittrust",
-      "name": "NDR InvIT Trust",
-      "status": "OPEN",
-      "segment": "Mainboard",
-      "exchange": "NSE, BSE",
-      "minPrice": 144.0,
-      "maxPrice": 145.0,
-      "lotSize": 15,
-      "issueSizeCr": 2.86,
-      "openSort": "2026-12-18",
-      "closeSort": "2026-12-22",
-      "dates": "Open: 18-Dec-2026 – 22-Dec-2026",
-      "subscription": {}
-    },
     {
       "id": "ecofuelsystemsindi",
       "name": "Eco Fuel Systems (India) Limited",
