@@ -1,7 +1,7 @@
 {
-  "lastUpdatedIST": "2026-12-23T16:43:43.598206+05:30",
-  "lastUpdatedLabel": "23 Dec 2026, 04:43 PM IST",
-  "todayISO": "2026-12-23",
+  "lastUpdatedIST": "2026-12-24T01:17:36.146941+05:30",
+  "lastUpdatedLabel": "24 Dec 2026, 01:17 AM IST",
+  "todayISO": "2026-12-24",
   "replaceAll": false,
   "sources": [
     "Groww IPO (groww.in/ipo)",
@@ -15,21 +15,6 @@
     "InvestorGain"
   ],
   "ipos": [
-    {
-      "id": "ecofuelsystemsindi",
-      "name": "Eco Fuel Systems (India) Limited",
-      "status": "OPEN",
-      "segment": "SME",
-      "exchange": "NSE Emerge",
-      "minPrice": 102.0,
-      "maxPrice": 108.0,
-      "lotSize": 15,
-      "issueSizeCr": 0.6,
-      "openSort": "2026-12-21",
-      "closeSort": "2026-12-23",
-      "dates": "Open: 21-Dec-2026 – 23-Dec-2026",
-      "subscription": {}
-    },
     {
       "id": "krishnabuildspacel",
       "name": "Krishna Buildspace Limited",
