@@ -1,6 +1,6 @@
 {
-  "lastUpdatedIST": "2026-12-24T01:17:36.146941+05:30",
-  "lastUpdatedLabel": "24 Dec 2026, 01:17 AM IST",
+  "lastUpdatedIST": "2026-12-24T16:42:46.607979+05:30",
+  "lastUpdatedLabel": "24 Dec 2026, 04:42 PM IST",
   "todayISO": "2026-12-24",
   "replaceAll": false,
   "sources": [
@@ -114,7 +114,7 @@
       "minPrice": 77.0,
       "maxPrice": 81.0,
       "lotSize": 15,
-      "issueSizeCr": 0.26,
+      "issueSizeCr": 0.19,
       "openSort": "2026-12-28",
       "closeSort": "2026-12-30",
       "dates": "Open: 28-Dec-2026 – 30-Dec-2026",
