@@ -1,7 +1,7 @@
 {
-  "lastUpdatedIST": "2026-12-27T16:28:26.759491+05:30",
-  "lastUpdatedLabel": "27 Dec 2026, 04:28 PM IST",
-  "todayISO": "2026-12-27",
+  "lastUpdatedIST": "2026-12-28T00:13:42.241702+05:30",
+  "lastUpdatedLabel": "28 Dec 2026, 12:13 AM IST",
+  "todayISO": "2026-12-28",
   "replaceAll": false,
   "sources": [
     "Groww IPO (groww.in/ipo)",
@@ -18,7 +18,7 @@
     {
       "id": "oswalcableslimited",
       "name": "Oswal Cables Limited",
-      "status": "UPCOMING",
+      "status": "OPEN",
       "segment": "Mainboard",
       "exchange": "NSE, BSE",
       "minPrice": 100.0,
@@ -33,7 +33,7 @@
     {
       "id": "shriramfoodindustr",
       "name": "Shriram Food Industry Limited",
-      "status": "UPCOMING",
+      "status": "OPEN",
       "segment": "Mainboard",
       "exchange": "NSE, BSE",
       "minPrice": 52.0,
@@ -48,7 +48,7 @@
     {
       "id": "translinetechnolog",
       "name": "Transline Technologies Limited",
-      "status": "UPCOMING",
+      "status": "OPEN",
       "segment": "Mainboard",
       "exchange": "NSE, BSE",
       "minPrice": 252.0,
@@ -63,7 +63,7 @@
     {
       "id": "conceptiatechnolog",
       "name": "Conceptia Technologies Limited",
-      "status": "UPCOMING",
+      "status": "OPEN",
       "segment": "SME",
       "exchange": "NSE Emerge",
       "minPrice": 77.0,
